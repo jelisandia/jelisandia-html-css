@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap');
+*{
+    background-color: #efebeb;
+}
+
+
+#logo-slika {
+    position: relative;
+    top:45px;
+}
+
+
+.meni {
+    background-color: transparent;
+    text-align: center;
+    font-family: 'DM Serif Display', sans-serif;
+    height: 80px;
+}
+
+.meni a {
+    color: black;
+    padding: 15px;
+    text-decoration: none;
+    font-size: 23px;
+    display: inline-block;
+    margin-left: 60px;
+    margin-right: 60px;
+    text-transform: lowercase;
+    transition:color 0.3 ease;
+} 
+
+.meni a:hover{
+    color: #8f8e8d;
+}
+
+.meni a:active{
+    color: #8f8e8d;
+}
+
+
+html, body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0; 
+  
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
+}
+
+.container {
+    max-width: 800px;
+    margin: 50px 80px;
+    overflow: hidden;
+}
+
+.profile-image {
+    float: left;
+    width: 50%;
+    height: 50%;
+    left: -30px;
+}
+
+.profile-image img {
+    width: 80%;
+    border-radius: 50%;
+}
+
+.profile-text {
+    float: right;
+    width: 50%; 
+    text-align: left;
+} 
+
+ .profile-text h1 {
+    color: #333;
+}
+
+.profile-text p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.bottom-text p{
+    clear: both;
+    text-align: center; 
+    margin-top: 20px; 
+    color: #666;
+    width: 100%;
+    line-height: 1.6;
+}
+
+a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+} 
+
+#nft {
+    max-width: 100%;
+    height: auto;
+    text-align: center;
+    
+} 

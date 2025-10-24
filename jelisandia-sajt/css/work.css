@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap');
+
+*{
+   
+   margin:0; padding:0;
+   box-sizing: border-box; 
+   outline: none; border:none;
+   text-decoration: none;
+   background-color: #efebeb;
+}
+
+#logo-slika {
+  
+   position: relative;
+   top: 45px;
+}
+
+
+.meni {
+    background-color: transparent;
+    text-align: center;
+    font-family: 'DM Serif Display', sans-serif;
+}
+
+.meni a {
+    color: black;
+    padding: 15px;
+    text-decoration: none;
+    font-size: 23px;
+    display: inline-block;
+    margin-left: 60px;
+    margin-right: 60px;
+    text-transform: lowercase;
+    transition:color 0.3 ease;
+} 
+
+.meni a:hover{
+    color: #8f8e8d;
+}
+
+.meni a:active{
+    color: #8f8e8d;
+}
+
+html{
+   font-size: 62.5%;
+   overflow-x: hidden; 
+
+}
+
+body{
+    align-items: center;
+}
+
+.container{
+   max-width: 1200px;
+   margin:0 auto;
+   padding:5rem 3rem;
+   
+}
+
+
+.container .slike-container{
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+   gap:2rem;
+   
+}
+
+.container .slike-container .slika{
+   text-align: center;
+   font-family: Arial, Helvetica, sans-serif;
+   padding:3rem 2rem;
+   background: rgba(231, 231, 222, 0.488);
+   box-shadow: 0 .5rem 1rem rgba(0,0,0,.1); 
+   cursor: pointer;
+}
+
+
+.container .slike-container .slika img{
+   height: 25rem;
+}
+
+
+.container .slike-container .slika h3{
+   padding:.7rem 1rem;
+   font-size: 2rem;
+   font-family: Arial, Helvetica, sans-serif;
+}
+
+.container .slike-container .slika:hover h3{
+   color:#c846c8;
+}
+
+
+.slike-preview{
+   position: fixed;
+   top:0; left:0;
+   min-height: 100vh;
+   width: 100%;
+   background: rgba(0,0,0,.8);
+   display: none;
+   align-items: center;
+   justify-content: center;
+}
+
+.slike-preview .preview{
+   display: none;
+   padding:7rem;
+   text-align: center;
+   background:efebeb;
+   position: relative;
+   margin:5rem;
+   width: 60rem;
+}
+
+.slike-preview .preview.active{
+   display: inline-block;
+}
+
+.slike-preview .preview img{
+   height: 30rem;
+}
+
+.slike-preview .preview .fa-times{
+   position: absolute;
+   top:1rem; right:1.5rem;
+   cursor: pointer;
+   color:#444;
+   font-size: 4rem;
+}
+
+
+.slike-preview .preview h3{
+   color:#444;
+   padding:.5rem 0;
+   font-size: 2.5rem;
+   font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.slike-preview .preview p{
+   line-height: 1.5;
+   padding:1rem 0;
+   font-size: 1.6rem;
+   color:#777;
+   font-family: Arial, Helvetica, sans-serif;
+
+}
+
+
+@media (max-width:991px){
+
+   html{
+      font-size: 55%;
+   }
+
+}
+
+@media (max-width:768px){
+
+   .slike-preview .preview img{
+      height: 25rem;
+   }
+
+}
+
+@media (max-width:450px){
+
+   html{
+      font-size: 50%;
+   }
+
+}
+

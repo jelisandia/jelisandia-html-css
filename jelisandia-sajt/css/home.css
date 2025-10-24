@@ -1,0 +1,153 @@
+ @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap');
+
+ body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+	background-color: #efebeb;
+}
+
+#logo-slika {
+    position: relative;
+}
+
+
+.meni {
+    background-color: transparent;
+    text-align: center;
+    font-family: 'DM Serif Display', sans-serif;
+}
+
+.meni a {
+    color: black;
+    padding: 15px;
+    text-decoration: none;
+    font-size: 23px;
+    display: inline-block;
+    margin-left: 60px;
+    margin-right: 60px;
+    text-transform: lowercase;
+    transition:color 0.3 ease;
+} 
+
+.meni a:hover{
+    color: #8f8e8d;
+}
+
+.meni a:active{
+    color: #8f8e8d;
+}
+
+
+
+.davitelj {
+	position: relative;
+	width: 970.2px;
+    height: 675.6px;
+    top:70px;
+}
+
+.davitelj__img {
+	display: block;
+	width: 100%;
+}
+
+.davitelj__overlay {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background: rgba(0, 0, 0, 0.6);
+	color: #ffffff;
+	font-family: 'Quicksand', sans-serif;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	opacity: 0;
+	transition: opacity 0.25s;
+    backdrop-filter: blur(5px);
+}
+
+
+.davitelj__overlay>* {
+	transform: translateY(20px);
+	transition: transform 0.25s;
+}
+
+.davitelj__overlay:hover {
+	opacity: 1;
+}
+
+.davitelj__overlay:hover>* {
+	transform: translateY(0);
+}
+
+.davitelj__title {
+	font-size: 3em;
+	font-weight: bold;
+}
+
+.davitelj__description {
+	font-size: 1.25em;
+	margin-top: 0.25em;
+}
+
+ .maratonci {
+	position: relative;
+	width: 970px;
+    height: 676px;
+    top:100px;
+    overflow: hidden;
+}
+
+.maratonci__img {
+	display: block;
+	width: 100%;
+    height: auto;
+}
+
+.maratonci__overlay {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background: rgba(0, 0, 0, 0.6);
+	color: #ffffff;
+	font-family: 'Quicksand', sans-serif;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	opacity: 0;
+	transition: opacity 0.25s;
+    backdrop-filter: blur(5px);
+    box-sizing: border-box;
+}
+
+
+.maratonci__overlay>* {
+	transform: translateY(20px);
+	transition: transform 0.25s;
+}
+
+.maratonci__overlay:hover {
+	opacity: 1;
+}
+
+.maratonci__overlay:hover>* {
+	transform: translateY(0);
+}
+
+.maratonci__title {
+	font-size: 3em;
+	font-weight: bold;
+}
+
+.maratonci__description {
+	font-size: 1.25em;
+	margin-top: 0.25em;
+} 
+

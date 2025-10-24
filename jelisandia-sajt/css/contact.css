@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap');
+*{
+    background-color: #efebeb;
+    margin: 0;
+}
+
+#logo-slika {
+    position: relative;
+    top: 45px;
+}
+
+
+.meni {
+    background-color: transparent;
+    text-align: center;
+    font-family: 'DM Serif Display', sans-serif;
+}
+
+.meni a {
+    color: black;
+    padding: 15px;
+    text-decoration: none;
+    font-size: 23px;
+    display: inline-block;
+    margin-left: 60px;
+    margin-right: 60px;
+    text-transform: lowercase;
+    transition:color 0.3 ease;
+} 
+
+.meni a:hover{
+    color: #8f8e8d;
+}
+
+.meni a:active{
+    color: #8f8e8d;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: relative;
+    align-items: center;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 70px auto; 
+    overflow: hidden;
+    display: flex;
+  
+}
+
+.form-container {
+    padding: 30px;;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 30px; 
+    flex-grow: 1; 
+    margin-right: 20px; 
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    float: left;
+}
+
+label {
+    margin-bottom: 8px;
+    font-weight: bold;
+    display: inline-block;
+    width: 300px;
+
+}
+
+input,
+textarea {
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    width: 100%;
+    align-items: center;
+    border: dotted rgb(93, 24, 24);;
+}
+
+button {
+    background-color: rgb(160, 121, 97);
+    color: rgb(93, 24, 24);
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100px;
+}
+
+h2{
+    font-size: 70px;
+    margin-bottom: 10px;
+    color: black;
+  }
+  
+.form-info{
+    font-size: 30px;
+    padding-left: 20px;
+    color: #666;
+    width: 100%;
+    line-height: 2;
+    margin-top: 20px;
+    text-align: left;
+  }
+.socials {
+    display: flex;
+    padding-left: 160px; /*udaljenost od forme*/
+    margin: 20px 0 40px 0;
+    overflow: visible;
+  }
+
+.icons {
+    width: 50px;
+    height: auto;
+    margin-right: 50px;
+    margin-top: 30px;  /*pomeranje dugmica nadole*/
+    align-items: center;
+    padding-left: 50px;
+  }
+  
+  .clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+  
